@@ -109,7 +109,7 @@ internal static class GearControl
         }
     }
 
-    private static void Configure(int gameId, int managerId, string directory)
+    internal static void Configure(int gameId, int managerId, string directory)
     {
         string optimizedGame = Path.Combine(directory, "jshyl5_game.exe");
         string game = File.Exists(optimizedGame) ? optimizedGame : Path.Combine(directory, "jshyl5.exe");
